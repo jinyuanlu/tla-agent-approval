@@ -123,4 +123,6 @@ Approval.tla              the spec, commented for readers new to TLA+
 run.sh                    checks every row against every property
 ```
 
+For checking plain-English properties, stateful property tests, Kani, Verus, and TLA+ specs on every pull request, see [proob](https://proob.ai) ([proob-ai/proob](https://github.com/proob-ai/proob)).
+
 MIT.
